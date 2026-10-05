@@ -41,24 +41,57 @@ namespace Pis1laba
     {
         private static void Main(string[] args)
         {
+            List<ProductReceipt> receiptsList = new List<ProductReceipt>();
             Console.WriteLine("Введите данные в формате ГГГГ.ММ.ДД 'Название товара' кол-во (или просто нажмите Enter для выхода):");
 
             while (true)
             {
-                Console.Write("\nСтрока: ");
-                string input = Console.ReadLine();
+                Console.WriteLine("\n=== МЕНЮ ===");
+                Console.WriteLine("1. Добавить объект");
+                Console.WriteLine("2. Вывести список объектов");
+                Console.WriteLine("3. Прервать программу");
+                Console.Write("Выберите пункт (1-3): ");
 
-                if (input == "")
+                string choice = Console.ReadLine();
+
+                if (choice == "1")
                 {
+                    Console.WriteLine("\nВведите строку вида: гггг.мм.дд \"Название\" количество");
+                    Console.Write("Ввод: ");
+                    string input = Console.ReadLine();
+
+                    ProductReceipt item = ProductReceipt.Parse(input);
+                    receiptsList.Add(item);
+
+                    Console.WriteLine("Успешно добавлено!");
+                }
+                else if (choice == "2")
+                {
+                    Console.WriteLine("\n=== СПИСОК ДОБАВЛЕННЫХ ОБЪЕКТОВ ===");
+
+                    if (receiptsList.Count == 0)
+                    {
+                        Console.WriteLine("Список пока пуст.");
+                    }
+                    else
+                    {
+                        for (int i = 0; i < receiptsList.Count; i++)
+                        {
+                            Console.WriteLine($"{i + 1}. {receiptsList[i].ToString()}");
+                        }
+                    }
+                    Console.Write("\nСтрока: ");
+                }
+                else if (choice == "3")
+                {
+                    Console.WriteLine("\nПрограмма завершена.");
                     break;
                 }
-
-                ProductReceipt receipt = ProductReceipt.Parse(input);
-                string text = receipt.ToString();
-                Console.WriteLine($"Создан объект: {text}");
+                else
+                {
+                    Console.WriteLine("Неверный ввод! Введите 1,2 или 3.");
+                }
             }
-
-            Console.WriteLine("Программа завершена.");
         }
     }
 }
