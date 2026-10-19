@@ -1,97 +1,118 @@
-﻿using System;
+﻿//using System;
+//using System.Collections.Generic;
 
-namespace Pis1laba
-{
-    public class ProductReceipt
-    {
-        public DateTime Date { get; set; }
-        public string ProductName { get; set; }
-        public int Quantity { get; set; }
+//namespace Pis1laba
+//{
+//    internal class Program
+//    {
+//        private static void Main(string[] args)
+//        {
+//            List<ProductReceipt> receiptsList = new List<ProductReceipt>();
+//            List<StockItem> stockItems = new List<StockItem>();
 
-        public ProductReceipt(DateTime date, string productName, int quantity)
-        {
-            Date = date;
-            ProductName = productName;
-            Quantity = quantity;
-        }
+//            Console.WriteLine("Формат ввода (10 полей через ';'):");
+//            Console.WriteLine("дата;товар;кол-во;цена;поставщик;страна;рейтинг;склад;адрес;вместимость");
+//            Console.WriteLine("Пример:");
+//            Console.WriteLine("2024.05.10;Молоко;100;59.90;Молочный мир;Россия;8;Главный склад;ул. Ленина 1;5000");
 
-        public static ProductReceipt Parse(string input)
-        {
-            int firstQuote = input.IndexOf('"');
-            int lastQuote = input.LastIndexOf('"');
+//            while (true)
+//            {
+//                Console.WriteLine("\n=== МЕНЮ ===");
+//                Console.WriteLine("1. Добавить объект");
+//                Console.WriteLine("2. Вывести список поступлений");
+//                Console.WriteLine("3. Показать все объекты склада (полиморфный вызов)");
+//                Console.WriteLine("4. Разместить товар на складе");
+//                Console.WriteLine("5. Прервать программу");
+//                Console.Write("Выберите пункт (1-5): ");
 
-            string datePart = input.Substring(0, firstQuote).Trim();
-            string namePart = input.Substring(firstQuote + 1, lastQuote - firstQuote - 1);
-            string quantityPart = input.Substring(lastQuote + 1).Trim();
+//                string choice = Console.ReadLine();
 
-            DateTime date = DateTime.Parse(datePart);
-            string productName = namePart;
-            int quantity = int.Parse(quantityPart);
+//                if (choice == "1")
+//                {
+//                    Console.Write("\nВвод: ");
+//                    string input = Console.ReadLine();
 
-            return new ProductReceipt(date, productName, quantity);
-        }
+//                    try
+//                    {
+//                        ProductReceipt item = ProductReceipt.Parse(input);
+//                        receiptsList.Add(item);
+//                        stockItems.Add(item.Supplier);
+//                        stockItems.Add(item.Warehouse);
+//                        Console.WriteLine("Успешно добавлено!");
+//                    }
+//                    catch (Exception ex)
+//                    {
+//                        Console.WriteLine($"Ошибка разбора: {ex.Message}");
+//                    }
+//                }
+//                else if (choice == "2")
+//                {
+//                    Console.WriteLine("\n=== СПИСОК ПОСТУПЛЕНИЙ ===");
 
-        public override string ToString()
-        {
-            return $"Дата: {Date:yyyy.MM.dd} | Товар: \"{ProductName}\" | Количество: {Quantity} шт.";
-        }
-    }
+//                    if (receiptsList.Count == 0)
+//                    {
+//                        Console.WriteLine("Список пуст.");
+//                    }
+//                    else
+//                    {
+//                        for (int i = 0; i < receiptsList.Count; i++)
+//                        {
+//                            Console.WriteLine($"{i + 1}. {receiptsList[i]}");
+//                        }
+//                    }
+//                }
+//                else if (choice == "3")
+//                {
+//                    Console.WriteLine("\n=== ВСЕ ОБЪЕКТЫ СКЛАДА (полиморфный вызов) ===");
 
-    internal class Program
-    {
-        private static void Main(string[] args)
-        {
-            List<ProductReceipt> receiptsList = new List<ProductReceipt>();
-            Console.WriteLine("Введите данные в формате ГГГГ.ММ.ДД 'Название товара' кол-во (или просто нажмите Enter для выхода):");
-
-            while (true)
-            {
-                Console.WriteLine("\n=== МЕНЮ ===");
-                Console.WriteLine("1. Добавить объект");
-                Console.WriteLine("2. Вывести список объектов");
-                Console.WriteLine("3. Прервать программу");
-                Console.Write("Выберите пункт (1-3): ");
-
-                string choice = Console.ReadLine();
-
-                if (choice == "1")
-                {
-                    Console.WriteLine("\nВведите строку вида: гггг.мм.дд \"Название\" количество");
-                    Console.Write("Ввод: ");
-                    string input = Console.ReadLine();
-
-                    ProductReceipt item = ProductReceipt.Parse(input);
-                    receiptsList.Add(item);
-
-                    Console.WriteLine("Успешно добавлено!");
-                }
-                else if (choice == "2")
-                {
-                    Console.WriteLine("\n=== СПИСОК ДОБАВЛЕННЫХ ОБЪЕКТОВ ===");
-
-                    if (receiptsList.Count == 0)
-                    {
-                        Console.WriteLine("Список пока пуст.");
-                    }
-                    else
-                    {
-                        for (int i = 0; i < receiptsList.Count; i++)
-                        {
-                            Console.WriteLine($"{i + 1}. {receiptsList[i].ToString()}");
-                        }
-                    }
-                    Console.Write("\nСтрока: ");
-                }
-                else if (choice == "3")
-                {
-                    Console.WriteLine("\nПрограмма завершена.");
-                    break;
-                }
-                else
-                {
-                    Console.WriteLine("Неверный ввод! Введите 1,2 или 3.");
-                }
-            }
-        }
-    }
-}
+//                    if (stockItems.Count == 0)
+//                    {
+//                        Console.WriteLine("Пусто.");
+//                    }
+//                    else
+//                    {
+//                        foreach (StockItem item in stockItems)
+//                        {
+//                            Console.WriteLine(item.GetInfo());
+//                        }
+//                    }
+//                }
+//                else if (choice == "4")
+//                {
+//                    Console.Write("\nНомер поступления: ");
+//                    if (int.TryParse(Console.ReadLine(), out int idx) &&
+//                        idx >= 1 && idx <= receiptsList.Count)
+//                    {
+//                        ProductReceipt r = receiptsList[idx - 1];
+//                        Warehouse w = r.Warehouse as Warehouse;
+//                        if (w == null)
+//                        {
+//                            Console.WriteLine("Склад не найден.");
+//                        }
+//                        else if (w.TryStore(r.Quantity))
+//                        {
+//                            Console.WriteLine($"Размещено. Свободно: {w.FreeSpace}");
+//                        }
+//                        else
+//                        {
+//                            Console.WriteLine("Недостаточно места!");
+//                        }
+//                    }
+//                    else
+//                    {
+//                        Console.WriteLine("Неверный номер.");
+//                    }
+//                }
+//                else if (choice == "5")
+//                {
+//                    Console.WriteLine("\nПрограмма завершена.");
+//                    break;
+//                }
+//                else
+//                {
+//                    Console.WriteLine("Неверный ввод! Введите 1-5.");
+//                }
+//            }
+//        }
+//    }
+//}
