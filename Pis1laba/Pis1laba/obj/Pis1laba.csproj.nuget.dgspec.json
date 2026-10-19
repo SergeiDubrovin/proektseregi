@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\serega\\source\\repos\\Pis1laba\\Pis1laba\\Pis1laba.csproj": {}
+    "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba\\Pis1laba.csproj": {}
   },
   "projects": {
-    "C:\\Users\\serega\\source\\repos\\Pis1laba\\Pis1laba\\Pis1laba.csproj": {
+    "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba\\Pis1laba.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\serega\\source\\repos\\Pis1laba\\Pis1laba\\Pis1laba.csproj",
+        "projectUniqueName": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba\\Pis1laba.csproj",
         "projectName": "Pis1laba",
-        "projectPath": "C:\\Users\\serega\\source\\repos\\Pis1laba\\Pis1laba\\Pis1laba.csproj",
+        "projectPath": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba\\Pis1laba.csproj",
         "packagesPath": "C:\\Users\\serega\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\serega\\source\\repos\\Pis1laba\\Pis1laba\\obj\\",
+        "outputPath": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
