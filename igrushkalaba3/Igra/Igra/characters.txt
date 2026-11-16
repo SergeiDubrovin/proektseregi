@@ -1,0 +1,4 @@
+Swordsman, 150, 20, 8
+Archer, 90, 15, 1.5
+Mage, 70, 25, 100
+Archer, 85, 18, 1.8
