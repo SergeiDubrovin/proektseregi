@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Pis1laba.Tests/Pis1laba.Tests.csproj" Id="53db7383-2f51-429f-9787-1420a814b1a0" />
   <Project Path="Pis1laba/Pis1laba.csproj" />
 </Solution>

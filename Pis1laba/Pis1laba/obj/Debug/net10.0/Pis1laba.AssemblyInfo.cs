@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Pis1laba")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ec90fff8ba64353b6bb022a162b4e3d5720ade0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0052b1c9d118b76529a51d55b0b1fe7269ac47c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Pis1laba")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Pis1laba")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

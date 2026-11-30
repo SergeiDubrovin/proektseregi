@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\serega\\proektseregi\\Pis1laba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\menutests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\menutests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\menuitemtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\menuitemtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\productreceipttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\productreceipttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\warehousetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\warehousetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\suppliertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\suppliertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\stockitemtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\stockitemtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\consolecollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\consolecollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|c:\\users\\serega\\proektseregi\\pis1laba\\pis1laba.tests\\consolescope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DB7383-2F51-429F-9787-1420A814B1A0}|Pis1laba.Tests\\Pis1laba.Tests.csproj|solutionrelative:pis1laba.tests\\consolescope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 381,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuTests.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\MenuTests.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\MenuTests.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\MenuTests.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\MenuTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:14:39.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuItemTests.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\MenuItemTests.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\MenuItemTests.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\MenuItemTests.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\MenuItemTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:14:03.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductReceiptTests.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\ProductReceiptTests.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\ProductReceiptTests.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\ProductReceiptTests.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\ProductReceiptTests.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAowEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:13:12.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WarehouseTests.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\WarehouseTests.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\WarehouseTests.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\WarehouseTests.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\WarehouseTests.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvz8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:12:28.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SupplierTests.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\SupplierTests.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\SupplierTests.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\SupplierTests.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\SupplierTests.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:11:58.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StockItemTests.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\StockItemTests.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\StockItemTests.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\StockItemTests.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\StockItemTests.cs",
+              "ViewState": "AgIAAAsAAABgNDMzMzMwwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:11:18.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConsoleCollection.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\ConsoleCollection.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\ConsoleCollection.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\ConsoleCollection.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\ConsoleCollection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:10:46.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\AssemblyInfo.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:09:22.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConsoleScope.cs",
+              "DocumentMoniker": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\ConsoleScope.cs",
+              "RelativeDocumentMoniker": "Pis1laba.Tests\\ConsoleScope.cs",
+              "ToolTip": "C:\\Users\\serega\\proektseregi\\Pis1laba\\Pis1laba.Tests\\ConsoleScope.cs",
+              "RelativeToolTip": "Pis1laba.Tests\\ConsoleScope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T11:05:37.211Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 19,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
