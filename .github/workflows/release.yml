@@ -1,0 +1,126 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  test:
+    name: Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Run tests
+        run: dotnet test Pis1laba/Pis1laba.Tests/Pis1laba.Tests.csproj -c Release
+
+  build:
+    name: ${{ matrix.platform }} (${{ matrix.bundle }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        platform:
+          - windows-x64
+          - windows-arm64
+          - linux-x64
+          - linux-arm64
+          - macos-apple-silicon
+          - macos-intel
+        bundle:
+          - standalone
+          - requires-dotnet
+        include:
+          - platform: windows-x64
+            rid: win-x64
+          - platform: windows-arm64
+            rid: win-arm64
+          - platform: linux-x64
+            rid: linux-x64
+          - platform: linux-arm64
+            rid: linux-arm64
+          - platform: macos-apple-silicon
+            rid: osx-arm64
+          - platform: macos-intel
+            rid: osx-x64
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Publish
+        run: |
+          if [ "${{ matrix.bundle }}" = "standalone" ]; then
+            SELF_CONTAINED=true
+          else
+            SELF_CONTAINED=false
+          fi
+
+          dotnet publish Pis1laba/Pis1laba/Pis1laba.csproj \
+            -c Release \
+            -r ${{ matrix.rid }} \
+            --self-contained "$SELF_CONTAINED" \
+            -p:PublishSingleFile=true \
+            -p:IncludeNativeLibrariesForSelfExtract=true \
+            -p:DebugType=None \
+            -p:DebugSymbols=false \
+            -o publish
+
+      - name: Create archive
+        id: archive
+        run: |
+          asset="Pis1laba-${GITHUB_REF_NAME}-${{ matrix.platform }}-${{ matrix.bundle }}.zip"
+          chmod +x publish/Pis1laba publish/Pis1laba.exe 2>/dev/null || true
+          (cd publish && zip -r "../${asset}" .)
+          echo "asset=${asset}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pis1laba-${{ matrix.platform }}-${{ matrix.bundle }}
+          path: ${{ steps.archive.outputs.asset }}
+          if-no-files-found: error
+
+  release:
+    name: Publish GitHub Release
+    needs:
+      - test
+      - build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download archives
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+          pattern: Pis1laba-*
+          merge-multiple: true
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" dist/*.zip \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "Pis1laba ${GITHUB_REF_NAME}" \
+            --generate-notes
